@@ -1,7 +1,7 @@
 # Braille_Dictionary
 Open Source Dictionary for Braille level 1 and 2 - Alphabetized and categorized to learn and reference faster. 
 
-## Licence:
+## ⚖️ Licence:
 
 ### Licenced under the Creative Commons Licence
 
@@ -9,11 +9,13 @@ Open Source Dictionary for Braille level 1 and 2 - Alphabetized and categorized 
 - NC: Only noncommercial uses of the work are permitted.
 - SA: Adaptations must be shared under the same terms.
 
-### Author
+Link for the full copyright:  https://creativecommons.org/licenses/by-nc-sa/4.0/ 
 
-- Alan Dunbar - Veteran US Army and Georgia National Guard
+### 👨‍🦯‍➡️Author
 
-### Puropse of the Braille Dictionary
+- Alan Dunbar - Veteran, US Army and Georgia Army National Guard.
+
+### 💡Puropse of the Braille Dictionary
 
 The reason that I put together the Braille Dictionary is to help organize myself while 
 learning and becoming proficient in Braille. I became legally blind a short time ago 
@@ -31,6 +33,10 @@ by very caring, talented, and patient instructors who encouraged me when I was n
 and helped me to learn and healed me in many ways.
 
 This Braille Dictionary is dedicated to them.
+
+------------------------------------------------------------------------------------------
+
+
 
 
 
